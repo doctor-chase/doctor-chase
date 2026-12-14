@@ -7,11 +7,11 @@
   <tr>
     <td>
       <br>
-      <p align="center"> <img src="https://github.com/user-attachments/assets/fe13080d-a923-43fd-b31a-da74935ec170" width= "25" height= "auto" />⠀<img src="https://hits.sh/github.com/-mydigitalescape.svg?style=flat-square&label=CASES&extraCount=100&color=2B2630&labelColor=2B2630" width="auto" height="auto"> <img src="https://github.com/user-attachments/assets/e0307610-6841-4435-b569-c0507abf88d9" width= "25" height= "auto" /> </p>
+      <p align="center"> <img src="https://hits.sh/github.com/-mydigitalescape.svg?style=flat-square&label=CASES&extraCount=100&color=2B2630&labelColor=2B2630" width="auto" height="auto"> </p>
       <a href="https://www.tiktok.com/t/ZPFFq4EGh/"><img src="https://github.com/user-attachments/assets/435eb528-d143-4183-ac6b-62662a1a4ef3" width="350" /></a>
       <br><br>
       <p align="center">
-      <a href="https://fluffle.cc/anthonyy"><img height="13" src="https://github.com/user-attachments/assets/99a26f70-6c50-47e2-be95-98c5eefb133a" /></a>⠀<a href="https://doctorrchase.straw.page"><img height="13" src="https://github.com/user-attachments/assets/24aab611-24c8-4e05-a36b-35323a071fc8" /></a>⠀<a href="https://clickforfreemoney.atabook.org"><img height="13" src="https://github.com/user-attachments/assets/05cf41bc-1e05-4554-9de8-2be7333bae3f" /></a>⠀<a href="https://pronouns.cc/@nobodysfault"><img height="13" src="https://github.com/user-attachments/assets/0468bc67-5523-4244-9585-8ade6b2b543e" /></a>
+      <a href="https://fluffle.cc/anthonyy"><img height="17" src="https://github.com/user-attachments/assets/99a26f70-6c50-47e2-be95-98c5eefb133a" /></a>⠀<a href="https://doctorrchase.straw.page"><img height="17" src="https://github.com/user-attachments/assets/24aab611-24c8-4e05-a36b-35323a071fc8" /></a>⠀<a href="https://clickforfreemoney.atabook.org"><img height="17" src="https://github.com/user-attachments/assets/05cf41bc-1e05-4554-9de8-2be7333bae3f" /></a>⠀<a href="https://pronouns.cc/@nobodysfault"><img height="17" src="https://github.com/user-attachments/assets/0468bc67-5523-4244-9585-8ade6b2b543e" /></a>
       <br><br>
     </td>
   </tr>
