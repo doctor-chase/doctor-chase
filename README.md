@@ -7,7 +7,7 @@
   <tr>
     <td>
       <br>
-      <p align="center"> <img src="https://hits.sh/github.com/doctor-chase/hits.svg?style=flat-square&label=CASES%20SOLVED&color=2B2630&labelColor=2B2630" width="auto" height="auto"> </p>
+      <p align="center"> <img src="https://hits.sh/github.com/doctor-chase/hits.svg?style=flat-square&label=CASES%20SOLVED&extraCount=100&color=2B2630&labelColor=2B2630" width="auto" height="auto"> </p>
       <a href="https://www.tiktok.com/t/ZPFFq4EGh/"><img src="https://github.com/user-attachments/assets/435eb528-d143-4183-ac6b-62662a1a4ef3" width="350" /></a>
       <br><br>
       <p align="center">
