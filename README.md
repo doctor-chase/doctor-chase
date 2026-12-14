@@ -43,10 +43,10 @@
   <details>
     <summary>
     </summary>
+  </sub>
     <h5 align="center">
       <img src= "https://github.com/user-attachments/assets/98aaae36-1f30-4b86-9444-a8ceb9d8d2c6">
       <br>
       literally me! i love chase so much
     </h5>
   </details>
-  </sub>
