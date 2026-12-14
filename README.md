@@ -45,8 +45,17 @@
     </summary>
   </sub>
     <h5 align="center">
-      <img src= "https://github.com/user-attachments/assets/98aaae36-1f30-4b86-9444-a8ceb9d8d2c6">
+      <img width="350" src= "https://github.com/user-attachments/assets/98aaae36-1f30-4b86-9444-a8ceb9d8d2c6">
       <br>
       literally me! i love chase so much
+      <br>
+      <img width="350" src="https://github.com/user-attachments/assets/d2feafbd-9ade-48ee-a29c-a18989d99d07" />
+      <br>
+      <img width="350" src="https://github.com/user-attachments/assets/6f71f561-5456-4461-94db-6dd5c3ff7f7a" />
+      <br>
+      me and who. or whos. awww look at them
+      <br>
+      <img width="350" src="https://github.com/user-attachments/assets/01084d7a-9279-49a9-8b8d-bda26fe59afe" />
+
     </h5>
   </details>
