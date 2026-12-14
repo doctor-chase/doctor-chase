@@ -2,15 +2,16 @@
   <sub>$\text{\color{grey}this is not made with light mode in mind}$</sub>
 </p>
 <br>
-<p align="center"> <img src="https://github.com/user-attachments/assets/33529aa7-452a-4699-89e3-a67743c5bbc2" width= "25" height= "auto" />⠀<img src="https://hits.sh/github.com/-mydigitalescape.svg?style=flat-square&label=CASES&extraCount=2000&color=2B2630&labelColor=2B2630" width="auto" height="auto">⠀<img src="https://github.com/user-attachments/assets/f07b010c-fc93-460b-b366-e67a49565d00" width= "25" height= "auto" /> </p>
 <div align="center">
 <table>
   <tr>
     <td>
+      <br>
+      <p align="center">⠀<img src="https://hits.sh/github.com/-mydigitalescape.svg?style=flat-square&label=CASES&extraCount=100&color=2B2630&labelColor=2B2630" width="auto" height="auto"> </p>
       <a href="https://www.tiktok.com/t/ZPFFq4EGh/"><img src="https://github.com/user-attachments/assets/435eb528-d143-4183-ac6b-62662a1a4ef3" width="350" /></a>
       <br><br>
       <p align="center">
-      <a href="https://fluffle.cc/anthonyy"><img height="17" src="https://github.com/user-attachments/assets/d07b8e0d-c842-4f5e-b50b-ca2c90b341ac" /></a>⠀<a href="https://doctorrchase.straw.page"><img height="17" src="https://github.com/user-attachments/assets/d4c87531-70d6-4e57-9432-1adf2a6c68c8" /></a>⠀<a href="https://clickforfreemoney.atabook.org"><img height="17" src="https://github.com/user-attachments/assets/f9f25492-26fc-465f-b73d-474a25fa5f39" /></a>⠀<a href="https://pronouns.cc/@nobodysfault"><img height="17" src="https://github.com/user-attachments/assets/a5a57981-ab1d-4203-8cb0-ae8cfcdf498b" /></a>
+      <a href="https://fluffle.cc/anthonyy"><img height="13" src="https://github.com/user-attachments/assets/4ae2821a-3484-4458-8874-4b1a8043e2ba" /></a>⠀<a href="https://doctorrchase.straw.page"><img height="13" src="https://github.com/user-attachments/assets/3e6d4cfe-bfb0-4347-bafa-ca03e554f150" /></a>⠀<a href="https://clickforfreemoney.atabook.org"><img height="13" src="https://github.com/user-attachments/assets/429643a8-89a2-412c-bf50-da9e67cb80f1" /></a>⠀<a href="https://pronouns.cc/@nobodysfault"><img height="13" src="https://github.com/user-attachments/assets/39b672da-480a-46e6-b897-6d0feb53db91" /></a>
       <br><br>
     </td>
   </tr>
@@ -44,7 +45,9 @@
     <summary>
     </summary>
     <h5 align="center">
-      <img src= "https://file.garden/asE5VerOW0QCN2OQ/IMG_1761.gif"><br>me and my <a href="https://github.com/oncology-angel">big bro/loki</a>
+      <img src= "https://github.com/user-attachments/assets/98aaae36-1f30-4b86-9444-a8ceb9d8d2c6">
+      <br>
+      literally me! i love chase so much
     </h5>
   </details>
   </sub>
