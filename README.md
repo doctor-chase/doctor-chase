@@ -7,7 +7,7 @@
   <tr>
     <td>
       <br>
-      <p align="center"> <img src="<https://github.com/user-attachments/assets/fe13080d-a923-43fd-b31a-da74935ec170" width= "25" height= "auto" />⠀<img src="https://hits.sh/github.com/-mydigitalescape.svg?style=flat-square&label=CASES&extraCount=100&color=2B2630&labelColor=2B2630" width="auto" height="auto"> <img src="https://github.com/user-attachments/assets/e0307610-6841-4435-b569-c0507abf88d9" width= "25" height= "auto" /> </p>
+      <p align="center"> <img src="https://github.com/user-attachments/assets/fe13080d-a923-43fd-b31a-da74935ec170" width= "25" height= "auto" />⠀<img src="https://hits.sh/github.com/-mydigitalescape.svg?style=flat-square&label=CASES&extraCount=100&color=2B2630&labelColor=2B2630" width="auto" height="auto"> <img src="https://github.com/user-attachments/assets/e0307610-6841-4435-b569-c0507abf88d9" width= "25" height= "auto" /> </p>
       <a href="https://www.tiktok.com/t/ZPFFq4EGh/"><img src="https://github.com/user-attachments/assets/435eb528-d143-4183-ac6b-62662a1a4ef3" width="350" /></a>
       <br><br>
       <p align="center">
