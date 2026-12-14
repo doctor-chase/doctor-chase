@@ -17,10 +17,8 @@
   </tr>
 </table>
 </div>
-<br>
+<br> <br>
 <div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Griffy&size=18&pause=1000&color=D99AA7&center=true&width=435&lines=I+tell+you+my+dad+left%2C+my+mom+drank+herself+to+death;you+gonna+care+about+me+more%3F" alt="Typing SVG" /></a>
-<br> 
   <details>
     <summary>
       awards
