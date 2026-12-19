@@ -39,11 +39,10 @@
       </h5>
   </details>
   <br><br><br><br><br><br><br>
-  <sub>
   <details>
     <summary>
     </summary>
-  </sub>
+    <sub>
     <h5 align="center">
       <img width="350" src= "https://github.com/user-attachments/assets/98aaae36-1f30-4b86-9444-a8ceb9d8d2c6">
       <br>
@@ -55,4 +54,5 @@
       <br> <br>
       <img width="350" src="https://github.com/user-attachments/assets/01084d7a-9279-49a9-8b8d-bda26fe59afe" />
     </h5>
+    </sub>
   </details>
