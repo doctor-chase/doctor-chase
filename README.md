@@ -2,12 +2,11 @@
   <sub>$\text{\color{grey}this is not made with light mode in mind}$</sub>
 </p>
 <br>
+<p align="center"> <img src="https://hits.sh/github.com/doctor-chase/hits.svg?style=flat-square&label=CASES%20SOLVED&extraCount=100&color=000000&labelColor=000000" width="auto" height="auto"> </p>
 <div align="center">
 <table>
   <tr>
     <td>
-      <br>
-      <p align="center"> <img src="https://hits.sh/github.com/doctor-chase/hits.svg?style=flat-square&label=CASES%20SOLVED&extraCount=100&color=000000&labelColor=000000" width="auto" height="auto"> </p>
       <a href="https://www.tiktok.com/t/ZPFFq4EGh/"><img src="https://github.com/user-attachments/assets/74f8045c-1693-45ea-a6e7-d1af7eef2e40" width="350" /></a>
       <br><br>
       <p align="center">
