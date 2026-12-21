@@ -7,11 +7,11 @@
   <tr>
     <td>
       <br>
-      <p align="center"> <img src="https://hits.sh/github.com/doctor-chase/hits.svg?style=flat-square&label=CASES%20SOLVED&extraCount=100&color=2B2630&labelColor=2B2630" width="auto" height="auto"> </p>
+      <p align="center"> <img src="https://hits.sh/github.com/doctor-chase/hits.svg?style=flat-square&label=CASES%20SOLVED&extraCount=100&color=000000&labelColor=000000" width="auto" height="auto"> </p>
       <a href="https://www.tiktok.com/t/ZPFFq4EGh/"><img src="https://github.com/user-attachments/assets/74f8045c-1693-45ea-a6e7-d1af7eef2e40" width="350" /></a>
       <br><br>
       <p align="center">
-      <a href="https://fluffle.cc/anthonyy"><img height="17" src="https://github.com/user-attachments/assets/99a26f70-6c50-47e2-be95-98c5eefb133a" /></a>⠀<a href="https://doctorrchase.straw.page"><img height="17" src="https://github.com/user-attachments/assets/24aab611-24c8-4e05-a36b-35323a071fc8" /></a>⠀<a href="https://clickforfreemoney.atabook.org"><img height="17" src="https://github.com/user-attachments/assets/05cf41bc-1e05-4554-9de8-2be7333bae3f" /></a>⠀<a href="https://pronouns.cc/@nobodysfault"><img height="17" src="https://github.com/user-attachments/assets/8b0aa870-6154-4afa-9d30-1784b2e1b4be" /></a>
+      <a href="https://fluffle.cc/anthonyy"><img height="20" src="https://img.shields.io/badge/fluffle-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a><a href="https://doctorrchase.straw.page"><img height="20" src="https://img.shields.io/badge/strawpage-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a><a href="https://clickforfreemoney.atabook.org"><img height="20" src="https://img.shields.io/badge/新book-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a><a href="https://pronouns.cc/@nobodysfault"><img height="20" src="https://img.shields.io/badge/prns.cc-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>
       <br> <br>
     </td>
   </tr>
