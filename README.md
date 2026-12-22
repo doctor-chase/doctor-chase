@@ -10,7 +10,7 @@
       <a href="https://www.tiktok.com/t/ZPFFq4EGh/"><img src="https://github.com/user-attachments/assets/74f8045c-1693-45ea-a6e7-d1af7eef2e40" width="350" /></a>
       <br><br>
       <p align="center">
-      <a href=https://fluffle.cc/volakis"><img height="20" src="https://img.shields.io/badge/fluffle-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a><a href="https://doctorrchase.straw.page"><img height="20" src="https://img.shields.io/badge/strawpage-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a><a href="https://clickforfreemoney.atabook.org"><img height="20" src="https://img.shields.io/badge/新book-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a><a href="https://pronouns.cc/@nobodysfault"><img height="20" src="https://img.shields.io/badge/prns.cc-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>
+      <a href="https://fluffle.cc/volakis"><img height="20" src="https://img.shields.io/badge/fluffle-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a><a href="https://doctorrchase.straw.page"><img height="20" src="https://img.shields.io/badge/strawpage-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a><a href="https://clickforfreemoney.atabook.org"><img height="20" src="https://img.shields.io/badge/新book-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a><a href="https://pronouns.cc/@nobodysfault"><img height="20" src="https://img.shields.io/badge/prns.cc-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>
       <br> <br>
     </td>
   </tr>
