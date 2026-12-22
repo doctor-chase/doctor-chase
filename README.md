@@ -2,7 +2,7 @@
   <sub>$\text{\color{grey}this is not made with light mode in mind}$</sub>
 </p>
 <br>
-<p align="center"> <img src="https://hits.sh/github.com/doctor-chase/hits.svg?style=flat-square&label=CASES%20SOLVED&extraCount=100&color=000000&labelColor=000000" width="auto" height="auto"> </p>
+<p align="center"> <img src="https://hits.sh/github.com/doctor-chase/hits.svg?style=flat-square&label=CASES%20SOLVED&extraCount=50&color=000000&labelColor=000000" width="auto" height="auto"> </p>
 <div align="center">
 <table>
   <tr>
